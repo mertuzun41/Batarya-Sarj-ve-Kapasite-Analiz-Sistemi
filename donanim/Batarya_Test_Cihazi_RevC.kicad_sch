@@ -1,0 +1,440 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 76.2 60.96) (xy 106.68 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "300146ba-ddc5-44a5-86fa-95c84ff74801")
+	)
+	(wire
+		(pts
+			(xy 76.2 81.28) (xy 106.68 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ec715b9-a585-4fde-8d66-cac30da26750")
+	)
+	(wire
+		(pts
+			(xy 76.2 66.04) (xy 106.68 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1284587-76b3-4815-b458-79852970a6cb")
+	)
+	(wire
+		(pts
+			(xy 76.2 71.12) (xy 106.68 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c2bf4a-556d-40af-a16d-b82287c57973")
+	)
+	(wire
+		(pts
+			(xy 76.2 86.36) (xy 106.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5c63427-b8ee-4d31-9348-d781d070e34f")
+	)
+	(sheet
+		(at 25.4 50.8)
+		(size 50.8 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0dd9242d-5e5a-4c12-8b65-f7463e51508c")
+		(property "Sheetname" "01_INPUT_MUX"
+			(at 25.4 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_bq25798_input_mux.kicad_sch"
+			(at 25.4 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBUS" output
+			(at 76.2 60.96 0)
+			(uuid "ed4d8d74-3925-4e24-919c-7159b644cf64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VAC1" output
+			(at 76.2 66.04 0)
+			(uuid "44baa719-2df8-4ca8-8db2-065f7b88b8b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VAC2" output
+			(at 76.2 71.12 0)
+			(uuid "c2c4e006-ee84-46ba-9443-35cc7b21b394")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ACDRV1" input
+			(at 76.2 81.28 0)
+			(uuid "e4a6926e-7779-4acd-8db0-7f6afcc564ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ACDRV2" input
+			(at 76.2 86.36 0)
+			(uuid "20cd7db9-51ba-4de6-bf82-11599cbdd4cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Batarya_Test_Cihazi_RevC"
+				(path "/d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 124.46)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3a1e5a47-0496-4fc1-b567-591130b15651")
+		(property "Sheetname" "04_ESP32_S3"
+			(at 106.68 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_esp32_s3.kicad_sch"
+			(at 106.68 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Batarya_Test_Cihazi_RevC"
+				(path "/d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 45.72)
+		(size 60.96 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4c2374d4-b6c9-4ac4-8e2a-21f9d9810fb3")
+		(property "Sheetname" "02_BQ25798_POWER"
+			(at 106.68 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_bq25798_power.kicad_sch"
+			(at 106.68 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBUS" input
+			(at 106.68 60.96 180)
+			(uuid "8be0a360-7d87-4eab-a300-01b0a02c1965")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VAC1" input
+			(at 106.68 66.04 180)
+			(uuid "bcbe7aa0-6157-4497-9e58-dc10baa248be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VAC2" input
+			(at 106.68 71.12 180)
+			(uuid "12507b82-5501-4fae-810a-b5989ec06cef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACDRV1" output
+			(at 106.68 81.28 180)
+			(uuid "188f7569-0aa4-462d-9475-727901fc5b57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACDRV2" output
+			(at 106.68 86.36 180)
+			(uuid "56689258-dcd5-47b0-94a8-122caa02ac93")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Batarya_Test_Cihazi_RevC"
+				(path "/d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 187.96 50.8)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "91344af2-466b-40e4-a709-195c948714bb")
+		(property "Sheetname" "05_USB_POWER"
+			(at 187.96 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_usb_power.kicad_sch"
+			(at 187.96 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Batarya_Test_Cihazi_RevC"
+				(path "/d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 124.46)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c7550421-a33e-43b9-8ec1-26f781a61ef8")
+		(property "Sheetname" "03_BATTERY_PROTECTION"
+			(at 25.4 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_battery_protection.kicad_sch"
+			(at 25.4 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Batarya_Test_Cihazi_RevC"
+				(path "/d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 187.96 124.46)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e6f0d90d-2719-429e-8ec2-cc73124db607")
+		(property "Sheetname" "06_IO_FAN_DEBUG"
+			(at 187.96 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_io_fan_debug.kicad_sch"
+			(at 187.96 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Batarya_Test_Cihazi_RevC"
+				(path "/d36f3b91-3e4e-4a48-9c9a-8e43af2a49ef"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
