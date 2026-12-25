@@ -8,7 +8,9 @@ A single-board test device I am developing to charge 1S–4S Li-ion and LiPo bat
 
 The project is the subject of my 2026 TÜBİTAK 2209-A application on a wirelessly monitored, buck-boost-based battery charging and capacity test system.
 
-![3D top view of the battery test board](gorseller/kart_3d.png)
+![3D render of the battery test board](gorseller/kart_3d.png)
+
+*3D render: produced in Blender from the KiCad design, not a photo of an assembled board. Some components are shown with similar 3D models.*
 
 ## Key Specifications
 
@@ -53,6 +55,10 @@ The project is the subject of my 2026 TÜBİTAK 2209-A application on a wireless
 | Discharge current (ADC) | 1 |
 
 ## Hardware Design
+
+| Charging stage (3D render) | USB-C and ESP32-S3 (3D render) |
+|---|---|
+| ![Close-up 3D render of the BQ25798 charging stage](gorseller/kart_3d_sarj_kati.jpg) | ![Close-up 3D render of the USB-C connector and ESP32-S3 module](gorseller/kart_3d_usb_esp32.jpg) |
 
 ![Schematic of the BQ25798 charging stage](gorseller/sematik_sarj_kati.png)
 

@@ -8,7 +8,9 @@
 
 Proje, “Kablosuz İzlenebilir Buck-Boost Tabanlı Batarya Şarj ve Kapasite Test Sisteminin Geliştirilmesi” başlıklı TÜBİTAK 2209-A 2026 başvurumun konusudur.
 
-![Batarya test kartının üstten 3D görünümü](gorseller/kart_3d.png)
+![Batarya test kartının 3D render'ı](gorseller/kart_3d.png)
+
+*3D render: KiCad tasarımından Blender ile üretildi, dizilmiş kartın fotoğrafı değildir. Bazı parçalar benzer 3D modellerle gösterilmiştir.*
 
 ## Temel Bilgiler
 
@@ -53,6 +55,10 @@ Proje, “Kablosuz İzlenebilir Buck-Boost Tabanlı Batarya Şarj ve Kapasite Te
 | Deşarj akımı (ADC) | 1 |
 
 ## Donanım Tasarımı
+
+| Şarj katı (3D render) | USB-C ve ESP32-S3 (3D render) |
+|---|---|
+| ![BQ25798 şarj katının yakın plan 3D render'ı](gorseller/kart_3d_sarj_kati.jpg) | ![USB-C konnektörü ve ESP32-S3 modülünün yakın plan 3D render'ı](gorseller/kart_3d_usb_esp32.jpg) |
 
 ![BQ25798 şarj katının şematiği](gorseller/sematik_sarj_kati.png)
 
