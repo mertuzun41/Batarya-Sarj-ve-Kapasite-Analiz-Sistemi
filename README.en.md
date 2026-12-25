@@ -26,7 +26,7 @@ The project is the subject of my 2026 TÜBİTAK 2209-A application on a wireless
 
 ## System Architecture
 
-![Block diagram of the battery charging and capacity analysis system](gorseller/blok_diyagrami.png)
+![Block diagram of the battery charging and capacity analysis system](gorseller/blok_diyagrami_en.png)
 
 - **Input:** The board can be powered from two separate inputs. Each has a fuse and a back-to-back MOSFET pair; the BQ25798 selects the appropriate input.
 - **Charging:** The buck-boost topology can charge the pack whether the input voltage is below or above the battery voltage.
